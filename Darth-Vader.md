@@ -14,5 +14,5 @@ Y sufrimiento lleva a dolor.
 
 
 Cuando llego a la adustez y con toda la orden jedai destruida por su culpa. El maestro Sith Lord Palpatine lo nombra como su discípulo creando así a Darth Vader. En este punto llego a matar y a desafiar a su antiguo maestro Obi Wan Kenobi, del la cual, salio perdiendo y quemado en lava.
-
+![](https://github.com/DiegoFloresCEV/Github_DiegoFlores_2B/blob/main/Wikiresource/Darth%20Vader.jpg)
 En un futuro conservara un poco de su lado luminoso de la fuerza de manera que su hijo Luke Skywalker le aria revivir al 100% su lado luminoso i muriendo entre sus brazos.
