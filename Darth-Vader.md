@@ -19,3 +19,5 @@ Cuando llego a la adustez y con toda la orden jedai destruida por su culpa. El m
 ![](https://github.com/DiegoFloresCEV/Github_DiegoFlores_2B/blob/main/Wikiresource/Darth%20Vader.jpg)
 
 En un futuro conservara un poco de su lado luminoso de la fuerza de manera que su hijo Luke Skywalker le aria revivir al 100% su lado luminoso i muriendo entre sus brazos.
+
+![](https://github.com/DiegoFloresCEV/Github_DiegoFlores_2B/blob/main/Wikiresource/muerte-de-darth-vader.jpg)
