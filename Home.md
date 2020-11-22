@@ -1,1 +1,1 @@
-Esta es una Wiki de los dos usuarios mas emblematicos de la saga de Star Wars: [Darth Vader](https://github.com/DiegoFloresCEV/Github_DiegoFlores_2B/wiki/Darth-Vader) y Kylo Ren.
+Esta es una Wiki de los dos usuarios mas emblematicos de la saga de Star Wars: [Darth Vader](https://github.com/DiegoFloresCEV/Github_DiegoFlores_2B/wiki/Darth-Vader) y [Kylo Ren](https://github.com/DiegoFloresCEV/Github_DiegoFlores_2B/wiki/Kylo-Ren).
